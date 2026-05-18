@@ -1,5 +1,13 @@
 # @livekit/agents-plugin-mistral
 
+## 1.4.4
+
+### Patch Changes
+
+- Updated dependencies []:
+  - @livekit/agents@1.4.4
+  - @livekit/agents-plugin-mistralai@1.4.4
+
 ## 1.4.3
 
 ### Patch Changes

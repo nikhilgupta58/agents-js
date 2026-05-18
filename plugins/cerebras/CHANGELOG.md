@@ -1,5 +1,13 @@
 # @livekit/agents-plugin-cerebras
 
+## 1.4.4
+
+### Patch Changes
+
+- Updated dependencies [[`fc3cb83e595d5cefab50f0bcdb878ed1b7833265`](https://github.com/livekit/agents-js/commit/fc3cb83e595d5cefab50f0bcdb878ed1b7833265)]:
+  - @livekit/agents-plugin-openai@1.4.4
+  - @livekit/agents@1.4.4
+
 ## 1.4.3
 
 ### Patch Changes
